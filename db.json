@@ -1,0 +1,10 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Simran T",
+      "place": "Bangalore",
+      "phone": "123458789"
+    }
+  ]
+}
